@@ -2,9 +2,9 @@
 gsd_state_version: 1.0
 milestone: v1.0
 milestone_name: milestone
-status: executing
-stopped_at: Completed 01-05-PLAN.md
-last_updated: "2026-06-21T11:33:35.431Z"
+status: ready_to_plan
+stopped_at: Phase 01 complete (5/5) — ready to discuss Phase 2
+last_updated: 2026-06-21T11:36:18.644Z
 last_activity: 2026-06-21
 progress:
   total_phases: 10
@@ -21,13 +21,13 @@ progress:
 See: .planning/PROJECT.md (updated 2026-06-21)
 
 **Core value:** Friends can travel together through a performant browser 3D world, survive from their vehicle, discover useful places, and choose whether to settle or keep moving.
-**Current focus:** Phase 1: Runtime And 3D Prototype
+**Current focus:** Phase 2 — multiplayer and authority foundation
 
 ## Current Position
 
-Phase: 1 of 10 (Runtime And 3D Prototype)
-Plan: 5 of 5 in current phase
-Status: Ready to execute
+Phase: 2 of 10 (multiplayer and authority foundation)
+Plan: Not started
+Status: Ready to plan
 Last activity: 2026-06-21
 
 Progress: [██████████] 100%
@@ -36,7 +36,7 @@ Progress: [██████████] 100%
 
 **Velocity:**
 
-- Total plans completed: 0
+- Total plans completed: 5
 - Average duration: N/A
 - Total execution time: 0 hours
 
@@ -45,6 +45,7 @@ Progress: [██████████] 100%
 | Phase | Plans | Total | Avg/Plan |
 |-------|-------|-------|----------|
 | 1 | 0/5 | N/A | N/A |
+| 01 | 5 | - | - |
 
 **Recent Trend:**
 
@@ -73,7 +74,7 @@ None yet.
 
 ### Blockers/Concerns
 
-- Local shell reports Node v20.16.0, below Vite 8 requirement; Phase 1 must upgrade Node before app scaffolding.
+- Use Node 22.17.0 from `.nvmrc` for local commands; the default shell may still need `nvm use`.
 - `requirement.md` and `assets-inspiration/` remain untracked source/reference files unless the user decides to commit them separately.
 
 ## Deferred Items

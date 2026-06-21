@@ -14,7 +14,7 @@ Friends can travel together through a performant browser 3D world, survive from 
 
 ### Validated
 
-(None yet - ship to validate)
+- Phase 1 validated the runtime and 3D prototype foundation: Node 22 workspace, React/Vite web app, TypeScript server shell, shared prototype constants, PostgreSQL/Redis local services, rendered R3F scene, cube avatar, primitive vehicle/physics stub, and FPS/entity/chunk/network instrumentation.
 
 ### Active
 
@@ -88,6 +88,7 @@ Friends can travel together through a performant browser 3D world, survive from 
 | Build browser-first with React and Three.js | Requirement explicitly calls for React + Three.js and browser performance | Pending |
 | Make server authoritative for gameplay state | Prevents inventory, fuel, loot, trap, spawn, and camp manipulation | Pending |
 | Treat asset inspiration as implementation context | Requirement mandates reading relevant inspiration guides before related work | Pending |
+| Keep Phase 1 movement and metrics local-only | Runtime prototype should not imply multiplayer authority before Phase 2 | Validated in Phase 1 |
 
 ## Evolution
 
@@ -107,4 +108,4 @@ This document evolves at phase transitions and milestone boundaries.
 4. Update Context with current state
 
 ---
-*Last updated: 2026-06-21 after initialization*
+*Last updated: 2026-06-21 after Phase 1 completion*
