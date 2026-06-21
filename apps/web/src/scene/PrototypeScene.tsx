@@ -1,5 +1,6 @@
 import { Canvas } from "@react-three/fiber";
 
+import { AvatarPrototype } from "./AvatarPrototype";
 import { PrototypeCamera } from "./PrototypeCamera";
 import { TestField } from "./TestField";
 
@@ -11,6 +12,7 @@ export function PrototypeScene() {
       <directionalLight castShadow position={[6, 8, 4]} intensity={1.8} shadow-mapSize={[1024, 1024]} />
       <PrototypeCamera />
       <TestField />
+      <AvatarPrototype />
     </Canvas>
   );
 }
