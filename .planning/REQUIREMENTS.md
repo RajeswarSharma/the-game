@@ -13,7 +13,7 @@ Requirements for the MVP alpha. Each requirement maps to exactly one roadmap pha
 - [x] **SETUP-02**: Developer can start a React + Vite + TypeScript web app.
 - [x] **SETUP-03**: Developer can start a Node.js + TypeScript backend with HTTP and realtime entry points.
 - [x] **SETUP-04**: Client and server share typed protocol, domain, item, recipe, and chunk schemas.
-- [ ] **SETUP-05**: Developer can run local PostgreSQL and Redis services for persistence and active session state.
+- [x] **SETUP-05**: Developer can run local PostgreSQL and Redis services for persistence and active session state.
 
 ### 3D Scene And Avatar
 
@@ -200,7 +200,7 @@ Explicitly excluded from MVP. Documented to prevent scope creep.
 | SETUP-02 | Phase 1 | Complete |
 | SETUP-03 | Phase 1 | Complete |
 | SETUP-04 | Phase 1 | Complete |
-| SETUP-05 | Phase 1 | Pending |
+| SETUP-05 | Phase 1 | Complete |
 | SCENE-01 | Phase 1 | Pending |
 | SCENE-02 | Phase 1 | Pending |
 | SCENE-03 | Phase 1 | Pending |
