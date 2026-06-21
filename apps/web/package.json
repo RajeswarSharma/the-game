@@ -1,0 +1,26 @@
+{
+  "name": "@the-game/web",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0",
+    "build": "vite build",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "vitest run --passWithNoTests",
+    "test:e2e": "echo \"Playwright smoke tests are added in Plan 01-05\""
+  },
+  "dependencies": {
+    "@the-game/shared": "0.0.0",
+    "@vitejs/plugin-react": "^5.1.2",
+    "react": "^19.2.7",
+    "react-dom": "^19.2.7",
+    "typescript": "^6.0.3",
+    "vite": "^8.0.16"
+  },
+  "devDependencies": {
+    "@types/react": "^19.2.7",
+    "@types/react-dom": "^19.2.3",
+    "vitest": "^4.1.0"
+  }
+}
