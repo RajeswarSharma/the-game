@@ -47,7 +47,7 @@ Plans:
 **Wave 2** *(blocked on Wave 1 completion)*
 
 - [x] 01-02: Local PostgreSQL/Redis development services and environment configuration
-- [ ] 01-03: R3F scene, terrain blockout, camera, lighting, and render loop baseline
+- [x] 01-03: R3F scene, terrain blockout, camera, lighting, and render loop baseline
 
 **Wave 3** *(blocked on Wave 2 completion)*
 
@@ -271,7 +271,7 @@ Phases execute in numeric order: 1 -> 2 -> 3 -> 4 -> 5 -> 6 -> 7 -> 8 -> 9 -> 10
 
 | Phase | Plans Complete | Status | Completed |
 |-------|----------------|--------|-----------|
-| 1. Runtime And 3D Prototype | 2/5 | In Progress|  |
+| 1. Runtime And 3D Prototype | 3/5 | In Progress|  |
 | 2. Multiplayer And Authority Foundation | 0/5 | Not started | - |
 | 3. Shared World Generation And Streaming | 0/5 | Not started | - |
 | 4. Vehicle Travel And Sync | 0/5 | Not started | - |
