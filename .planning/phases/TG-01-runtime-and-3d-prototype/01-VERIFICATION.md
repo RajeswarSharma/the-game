@@ -39,6 +39,7 @@ Phase 1 achieved its goal: the supported TypeScript workspace exists, the web an
 | `npm run build` | PASS | Web Vite build and server/shared TypeScript builds completed; Vite emitted only the known large-chunk warning. |
 | Code review gate | PASS | `01-REVIEW.md` status is `clean`. |
 | Schema drift gate | PASS | `verify.schema-drift 01` reported no drift. |
+| Playwright visual sanity | PASS | Desktop `1280x720` and mobile `390x844` canvases filled the viewport and sampled nonblank; desktop movement changed canvas pixels. |
 
 ## Requirement Traceability
 
