@@ -51,7 +51,7 @@ Plans:
 
 **Wave 3** *(blocked on Wave 2 completion)*
 
-- [ ] 01-04: Cube avatar movement, collision, and primitive physics/vehicle prototype hooks
+- [x] 01-04: Cube avatar movement, collision, and primitive physics/vehicle prototype hooks
 
 **Wave 4** *(blocked on Wave 3 completion)*
 
@@ -271,7 +271,7 @@ Phases execute in numeric order: 1 -> 2 -> 3 -> 4 -> 5 -> 6 -> 7 -> 8 -> 9 -> 10
 
 | Phase | Plans Complete | Status | Completed |
 |-------|----------------|--------|-----------|
-| 1. Runtime And 3D Prototype | 3/5 | In Progress|  |
+| 1. Runtime And 3D Prototype | 4/5 | In Progress|  |
 | 2. Multiplayer And Authority Foundation | 0/5 | Not started | - |
 | 3. Shared World Generation And Streaming | 0/5 | Not started | - |
 | 4. Vehicle Travel And Sync | 0/5 | Not started | - |

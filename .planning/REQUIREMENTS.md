@@ -20,9 +20,9 @@ Requirements for the MVP alpha. Each requirement maps to exactly one roadmap pha
 - [x] **SCENE-01**: Player can open the game in a browser and enter a 3D world.
 - [x] **SCENE-02**: Player can see and traverse a basic terrain region.
 - [x] **SCENE-03**: Player has a third-person camera suitable for exploration and driving.
-- [ ] **SCENE-04**: Player can move a cube avatar with collision against terrain and objects.
-- [ ] **SCENE-05**: Physics supports basic player, terrain, and vehicle prototype interactions.
-- [ ] **AVTR-01**: Player can appear as a cute cube avatar consistent with `assets-inspiration/characters`.
+- [x] **SCENE-04**: Player can move a cube avatar with collision against terrain and objects.
+- [x] **SCENE-05**: Physics supports basic player, terrain, and vehicle prototype interactions.
+- [x] **AVTR-01**: Player can appear as a cute cube avatar consistent with `assets-inspiration/characters`.
 - [ ] **AVTR-02**: Player can select an avatar style and have that choice persist on the profile.
 
 ### Accounts, Multiplayer, And Authority
@@ -204,9 +204,9 @@ Explicitly excluded from MVP. Documented to prevent scope creep.
 | SCENE-01 | Phase 1 | Complete |
 | SCENE-02 | Phase 1 | Complete |
 | SCENE-03 | Phase 1 | Complete |
-| SCENE-04 | Phase 1 | Pending |
-| SCENE-05 | Phase 1 | Pending |
-| AVTR-01 | Phase 1 | Pending |
+| SCENE-04 | Phase 1 | Complete |
+| SCENE-05 | Phase 1 | Complete |
+| AVTR-01 | Phase 1 | Complete |
 | AVTR-02 | Phase 2 | Pending |
 | PERF-01 | Phase 1 | Pending |
 | ACCT-01 | Phase 2 | Pending |
