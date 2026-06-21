@@ -145,7 +145,7 @@ Requirements for the MVP alpha. Each requirement maps to exactly one roadmap pha
 - [ ] **UI-11**: Player can use a settings screen.
 - [ ] **ASSET-01**: Implementation work reads the relevant `assets-inspiration/` subfolder guide before building related characters, terrain, vehicles, resources, camps, or UI.
 - [ ] **ASSET-02**: Runtime assets are stored in a production asset path, not in `assets-inspiration/`.
-- [ ] **PERF-01**: Developer can view performance instrumentation for FPS, loaded chunks, entity count, and network activity.
+- [x] **PERF-01**: Developer can view performance instrumentation for FPS, loaded chunks, entity count, and network activity.
 - [ ] **PERF-02**: Game maintains 30 FPS minimum on mid-range desktop/laptop hardware during MVP scenarios.
 - [ ] **PERF-03**: Game targets 60 FPS on stronger hardware during MVP scenarios.
 - [ ] **PERF-04**: Distant terrain and objects use LOD, fog, simplified terrain, or impostors.
@@ -208,7 +208,7 @@ Explicitly excluded from MVP. Documented to prevent scope creep.
 | SCENE-05 | Phase 1 | Complete |
 | AVTR-01 | Phase 1 | Complete |
 | AVTR-02 | Phase 2 | Pending |
-| PERF-01 | Phase 1 | Pending |
+| PERF-01 | Phase 1 | Complete |
 | ACCT-01 | Phase 2 | Pending |
 | ACCT-02 | Phase 2 | Pending |
 | BACK-01 | Phase 2 | Pending |

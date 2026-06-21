@@ -11,7 +11,7 @@ The roadmap builds the MVP alpha from a playable browser 3D prototype into the f
 - Integer phases (1, 2, 3): Planned milestone work
 - Decimal phases (2.1, 2.2): Urgent insertions (marked with INSERTED)
 
-- [ ] **Phase 1: Runtime And 3D Prototype** - Establish supported tooling, app/server shells, basic scene, avatar movement, vehicle physics stub, and performance instrumentation.
+- [x] **Phase 1: Runtime And 3D Prototype** - Establish supported tooling, app/server shells, basic scene, avatar movement, vehicle physics stub, and performance instrumentation. (completed 2026-06-21)
 - [ ] **Phase 2: Multiplayer And Authority Foundation** - Add profiles, shared protocols, realtime sessions, parties, presence, and server-authoritative command boundaries.
 - [ ] **Phase 3: Shared World Generation And Streaming** - Build persisted chunks, three MVP biomes, chunk streaming, interest management, and random valid spawning.
 - [ ] **Phase 4: Vehicle Travel And Sync** - Turn the starter vehicle into the central multiplayer travel object with seats, fuel, durability, cargo, ownership, recovery, and sync.
@@ -55,7 +55,7 @@ Plans:
 
 **Wave 4** *(blocked on Wave 3 completion)*
 
-- [ ] 01-05: Performance instrumentation and technical prototype smoke tests
+- [x] 01-05: Performance instrumentation and technical prototype smoke tests
 
 ### Phase 2: Multiplayer And Authority Foundation
 
@@ -271,7 +271,7 @@ Phases execute in numeric order: 1 -> 2 -> 3 -> 4 -> 5 -> 6 -> 7 -> 8 -> 9 -> 10
 
 | Phase | Plans Complete | Status | Completed |
 |-------|----------------|--------|-----------|
-| 1. Runtime And 3D Prototype | 4/5 | In Progress|  |
+| 1. Runtime And 3D Prototype | 5/5 | Complete   | 2026-06-21 |
 | 2. Multiplayer And Authority Foundation | 0/5 | Not started | - |
 | 3. Shared World Generation And Streaming | 0/5 | Not started | - |
 | 4. Vehicle Travel And Sync | 0/5 | Not started | - |
