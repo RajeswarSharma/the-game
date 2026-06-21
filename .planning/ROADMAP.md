@@ -42,7 +42,7 @@ The roadmap builds the MVP alpha from a playable browser 3D prototype into the f
 Plans:
 **Wave 1**
 
-- [ ] 01-01: Runtime, workspace, Node upgrade, frontend/backend/shared package scaffolding
+- [x] 01-01: Runtime, workspace, Node upgrade, frontend/backend/shared package scaffolding
 
 **Wave 2** *(blocked on Wave 1 completion)*
 
@@ -271,7 +271,7 @@ Phases execute in numeric order: 1 -> 2 -> 3 -> 4 -> 5 -> 6 -> 7 -> 8 -> 9 -> 10
 
 | Phase | Plans Complete | Status | Completed |
 |-------|----------------|--------|-----------|
-| 1. Runtime And 3D Prototype | 0/5 | Not started | - |
+| 1. Runtime And 3D Prototype | 1/5 | In Progress|  |
 | 2. Multiplayer And Authority Foundation | 0/5 | Not started | - |
 | 3. Shared World Generation And Streaming | 0/5 | Not started | - |
 | 4. Vehicle Travel And Sync | 0/5 | Not started | - |

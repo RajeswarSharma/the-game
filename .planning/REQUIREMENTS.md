@@ -9,10 +9,10 @@ Requirements for the MVP alpha. Each requirement maps to exactly one roadmap pha
 
 ### Foundation
 
-- [ ] **SETUP-01**: Developer can run the project with a Node version supported by Vite 8.
-- [ ] **SETUP-02**: Developer can start a React + Vite + TypeScript web app.
-- [ ] **SETUP-03**: Developer can start a Node.js + TypeScript backend with HTTP and realtime entry points.
-- [ ] **SETUP-04**: Client and server share typed protocol, domain, item, recipe, and chunk schemas.
+- [x] **SETUP-01**: Developer can run the project with a Node version supported by Vite 8.
+- [x] **SETUP-02**: Developer can start a React + Vite + TypeScript web app.
+- [x] **SETUP-03**: Developer can start a Node.js + TypeScript backend with HTTP and realtime entry points.
+- [x] **SETUP-04**: Client and server share typed protocol, domain, item, recipe, and chunk schemas.
 - [ ] **SETUP-05**: Developer can run local PostgreSQL and Redis services for persistence and active session state.
 
 ### 3D Scene And Avatar
@@ -196,10 +196,10 @@ Explicitly excluded from MVP. Documented to prevent scope creep.
 
 | Requirement | Phase | Status |
 |-------------|-------|--------|
-| SETUP-01 | Phase 1 | Pending |
-| SETUP-02 | Phase 1 | Pending |
-| SETUP-03 | Phase 1 | Pending |
-| SETUP-04 | Phase 1 | Pending |
+| SETUP-01 | Phase 1 | Complete |
+| SETUP-02 | Phase 1 | Complete |
+| SETUP-03 | Phase 1 | Complete |
+| SETUP-04 | Phase 1 | Complete |
 | SETUP-05 | Phase 1 | Pending |
 | SCENE-01 | Phase 1 | Pending |
 | SCENE-02 | Phase 1 | Pending |
